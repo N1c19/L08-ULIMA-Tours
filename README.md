@@ -60,8 +60,8 @@ src/main/java/pe/edu/ulima/is2/viajes
     └── ReporteVentas
 
 src/test/java/pe/edu/ulima/is2/viajes
-├── cajablanca/                     (a implementar) PoliticaCancelacionTest
-├── cajanegra/                      (a implementar) RegistrarClienteTest
+├── cajablanca/                     (implementado) PoliticaCancelacionTest
+├── cajanegra/                      (implementado) RegistrarClienteTest
 ├── mocks/ReservaServiceTest        Configuración de Mockito + un caso de ejemplo
 ├── mutacion/CalculadoraPrecioTest  Suite heredada con alta cobertura... ¿y buena calidad?
 └── refactoring/                    Pruebas de caracterización (golden master) de reportes/
